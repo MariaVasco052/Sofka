@@ -1,10 +1,22 @@
+
 {
   "name": "sofka",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {},
-  "keywords": [],
+  "description": "Prueba técnica de QA Automation con Playwright y TypeScript",
+  "scripts": {
+    "test": "playwright test --workers=1",
+    "test:e2e": "playwright test tests/e2e --workers=1",
+    "test:api": "playwright test tests/api --workers=1",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [
+    "qa",
+    "automation",
+    "playwright",
+    "typescript",
+    "api-testing",
+    "e2e"
+  ],
   "author": "",
   "license": "ISC",
   "devDependencies": {

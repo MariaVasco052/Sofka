@@ -100,7 +100,6 @@ test.describe('SauceDemo - Flujo de compra', () => {
         const loginPage = new LoginPage(page);
 
         await loginPage.navigate();
-
         await loginPage.login(
             users.standardUser.username,
             users.standardUser.password
@@ -140,7 +139,7 @@ test.describe('SauceDemo - Flujo de compra', () => {
         await cartPage.navigate();
 
         // Validar contenido
-        expect(await cartPage.getCartItemsCount()).toBe(2);
+        await expect(cartPage.cartItems).toHaveCount(2);
 
         await expect(cartPage.getProduct('Sauce Labs Backpack'))
             .toBeVisible();
