@@ -19,7 +19,12 @@ export default defineConfig({
   workers: process.env.CI ? 1 : 2,
 
   // Generación de reporte HTML
-  reporter: 'html',
+  reporter: [
+    ['html', {
+      outputFolder: 'playwright-report',
+      open: 'never',
+    }],
+  ],
 
   // Configuraciones generales para las pruebas
   use: {
